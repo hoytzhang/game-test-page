@@ -35,13 +35,17 @@ body {
 
   cursor: default;
   color: #888;
-  background-color: transparent;
+  background-color: transparent !important;
 
   text-align: center;
   font-family: Helvetica, Verdana, Arial, sans-serif;
 
   display: flex;
   flex-direction: column;
+}
+
+html {
+  background-color: transparent !important;
 }
 
 canvas {
